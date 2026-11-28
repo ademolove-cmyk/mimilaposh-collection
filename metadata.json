@@ -1,0 +1,6 @@
+{
+  "name": "Mimlaposh Collection",
+  "description": "Luxury fashion e-commerce platform for clothing, shoes, handbags, and accessories — Style That Speaks. Elegance That Lasts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
